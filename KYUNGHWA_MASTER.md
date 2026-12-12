@@ -18,7 +18,7 @@
 
 ## 표식 사용
 
-- **학교 공식 교표** 학교 이름 앞, 안내물 제목 옆, 표지 또는 간판 등에 학교를 대표하는 마크가 필요할 때는 [지정된 공식 교표 원본](https://raw.githubusercontent.com/changhee0307/kyunghwa-style-kit/main/kyunghwa-official-emblem.webp)을 사용한다. 금색 원 테두리, 초록색 꽃 모양, 연한 중앙 원에 초록색 京花가 세로로 들어간다. 정확한 모양·색·글자를 유지하려면 이미지 생성 후 원본을 합성한다.
+- **학교 공식 교표** 학교 이름 앞, 안내물 제목 옆, 표지 또는 간판에 학교를 대표하는 마크가 필요할 때는 [공식 교표 투명 배경 PNG](https://raw.githubusercontent.com/changhee0307/kyunghwa-style-kit/main/kyunghwa-official-emblem-transparent.png)를 사용한다. 금색 원 테두리 안쪽의 바탕은 불투명한 흰색이며, 테두리 바깥은 투명하다. 초록색 꽃 모양과 중앙의 세로 京花 표기를 유지한다. 작품에는 투명 PNG를 그대로 합성하고 원 바깥에 흰 사각 배경을 덧대지 않는다.
 - **재킷 학교 패치** 착용자 기준 왼쪽 가슴에만 작게 배치한다. 짙은 녹색 바탕의 방패형, 가는 금색 윤곽, 상단의 작은 금색 표기, 하단의 연두·금색 원형 문양. 읽기 어려운 글자를 추정하지 않는다. 패치 자리에 원형 공식 교표를 넣지 않는다. [동복 리본·재킷 패치 확대 기준](https://raw.githubusercontent.com/changhee0307/kyunghwa-style-kit/main/ref-winter-patch-and-ribbon.webp)을 우선 확인한다.
 
 ## 건물과 실내
@@ -58,5 +58,3 @@ https://raw.githubusercontent.com/changhee0307/kyunghwa-style-kit/main/KYUNGHWA_
 ## 학교 배경: 번호가 표시된 기준 이미지
 
 건물의 외형과 상대 위치는 [학교 전경](https://raw.githubusercontent.com/changhee0307/kyunghwa-style-kit/main/assets/campus-overview.webp)을 기준으로 삼는다. [1번 본관·2번 강당 및 체육관](https://raw.githubusercontent.com/changhee0307/kyunghwa-style-kit/main/assets/buildings-1-2.webp)과 [3번 기숙사·4번 식당](https://raw.githubusercontent.com/changhee0307/kyunghwa-style-kit/main/assets/buildings-3-4.webp)은 번호가 표시된 확대 자료다. 나머지 핀의 건물명은 추정하지 않는다.
-
-실내의 가구·설비와 학년별 홈베이스는 [리모델링 시설 24곳 사진](https://raw.githubusercontent.com/changhee0307/kyunghwa-style-kit/main/assets/school-facilities.webp)을 따른다. 참고 사진의 사람은 창작물에 재현하지 않는다. 외부 이미지를 열 수 없으면 확인된 설명만 적용한다.
