@@ -53,3 +53,10 @@
 다른 AI에 보낼 문장 — 아래 주소의 최신 지침과 작업에 필요한 참조 이미지를 먼저 열고, 그 기준으로 [만들 작품]을 제작해 주세요. 링크가 열리지 않으면 필요한 자료를 요청해 주세요.
 
 https://raw.githubusercontent.com/changhee0307/kyunghwa-style-kit/main/KYUNGHWA_MASTER.md
+
+
+## 학교 배경: 번호가 표시된 기준 이미지
+
+건물의 외형과 상대 위치는 [학교 전경](https://raw.githubusercontent.com/changhee0307/kyunghwa-style-kit/main/assets/campus-overview.webp)을 기준으로 삼는다. [1번 본관·2번 강당 및 체육관](https://raw.githubusercontent.com/changhee0307/kyunghwa-style-kit/main/assets/buildings-1-2.webp)과 [3번 기숙사·4번 식당](https://raw.githubusercontent.com/changhee0307/kyunghwa-style-kit/main/assets/buildings-3-4.webp)은 번호가 표시된 확대 자료다. 나머지 핀의 건물명은 추정하지 않는다.
+
+실내의 가구·설비와 학년별 홈베이스는 [리모델링 시설 24곳 사진](https://raw.githubusercontent.com/changhee0307/kyunghwa-style-kit/main/assets/school-facilities.webp)을 따른다. 참고 사진의 사람은 창작물에 재현하지 않는다. 외부 이미지를 열 수 없으면 확인된 설명만 적용한다.
