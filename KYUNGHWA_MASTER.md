@@ -19,7 +19,7 @@
 ## 표식 사용
 
 - **학교 공식 교표** 학교 이름 앞, 안내물 제목 옆, 표지 또는 간판 등에 학교를 대표하는 마크가 필요할 때는 [지정된 공식 교표 원본](https://raw.githubusercontent.com/changhee0307/kyunghwa-style-kit/main/kyunghwa-official-emblem.webp)을 사용한다. 금색 원 테두리, 초록색 꽃 모양, 연한 중앙 원에 초록색 京花가 세로로 들어간다. 정확한 모양·색·글자를 유지하려면 이미지 생성 후 원본을 합성한다.
-- **재킷 학교 패치** 착용자 기준 왼쪽 가슴에만 작게 배치한다. 짙은 녹색 바탕의 방패형, 가는 금색 윤곽, 상단의 작은 금색 표기, 하단의 연두·금색 원형 문양. 읽기 어려운 글자를 추정하지 않는다. 패치 자리에 원형 공식 교표를 넣지 않는다. 출처는 아래 동아리 사진 중 유로퍼블릭.
+- **재킷 학교 패치** 착용자 기준 왼쪽 가슴에만 작게 배치한다. 짙은 녹색 바탕의 방패형, 가는 금색 윤곽, 상단의 작은 금색 표기, 하단의 연두·금색 원형 문양. 읽기 어려운 글자를 추정하지 않는다. 패치 자리에 원형 공식 교표를 넣지 않는다. [동복 리본·재킷 패치 확대 기준](https://raw.githubusercontent.com/changhee0307/kyunghwa-style-kit/main/ref-winter-patch-and-ribbon.webp)을 우선 확인한다.
 
 ## 건물과 실내
 
@@ -34,6 +34,8 @@
 - 시설 안내 사진에 나오는 도서실, 영어교실, 보건실, 위클래스실, 학운위실, 기도실, 교과교실, 학년별 홈베이스, 일반교실, 과학실, 컴퓨터실, 진로상담실, 하늘정원, 창의융합실, 미술실, 음악실, 라온짐, 청아람홀, 루멘홀, 강당(체육관), RAS 스마트 체육교실은 해당 사진의 가구와 설비를 따른다. 자료에 없는 출입구나 층별 배치, 동선은 확인 후 사용한다.
 
 ## 공개 참고 이미지
+
+- [본관 정면 실제 사진](https://raw.githubusercontent.com/changhee0307/kyunghwa-style-kit/main/ref-main-building.webp) · [캠퍼스 전경](https://raw.githubusercontent.com/changhee0307/kyunghwa-style-kit/main/ref-campus-overview.webp) · [리모델링 시설 사진 모음](https://raw.githubusercontent.com/changhee0307/kyunghwa-style-kit/main/ref-campus-facilities.webp).
 
 - [동아리 목록](https://kyunghwa.tiger-ssaem.chatgpt.site/#club) · 유로퍼블릭(동복 재킷·패치), 캘리그라피반(생활복 상의), 학교신문제작부(하복), 러닝부(체육복), Global Leaders’ Club·학생선교부(조끼 참고). AI 생성 표시가 있는 이미지는 외형 참고용으로만 사용하고 규격은 앞의 문장을 적용한다.
 - [하복 사진](https://kyunghwa.tiger-ssaem.chatgpt.site/hero-students.jpg) · [전경 지도](https://kyunghwa.tiger-ssaem.chatgpt.site/campus-map-final-white.png) · [시설 안내](https://kyunghwa.tiger-ssaem.chatgpt.site/#space) · [과학실](https://kyunghwa.tiger-ssaem.chatgpt.site/page-2.jpg) · [야구 점퍼 참고](https://kyunghwa.tiger-ssaem.chatgpt.site/school-together.webp).
